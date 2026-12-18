@@ -91,6 +91,16 @@ FAM_TEMP = {  # sobreescribe por familia cuando difiere del segmento
  "Equipo y aparatología":                  ([2,1,1,1,2,1,2,2,1,1,3,3], "Buen Fin (Nov) y cierre fiscal (Dic); graduaciones (May-Jun)"),
  "Insumos generales":                      ([2,2,2,2,2,2,2,2,2,2,2,2], "Estable"),
 }
+# Calendario REAL (generado por recalc_estacionalidad.py desde el export SICAR).
+# Si existe calendario_real.json junto a este archivo, sustituye al supuesto por familia.
+import json as _json, os as _os
+_REAL_PATH = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "calendario_real.json")
+FAM_TEMP_REAL = {}
+if _os.path.exists(_REAL_PATH):
+    with open(_REAL_PATH, encoding="utf-8") as _f:
+        FAM_TEMP_REAL = {k: (v["niveles"], v["motivo"]) for k, v in _json.load(_f).items()}
+
 def temporada(fam, seg):
+    if fam in FAM_TEMP_REAL: return FAM_TEMP_REAL[fam]
     if fam in FAM_TEMP: return FAM_TEMP[fam]
     return (TEMPORADA.get(seg, [2]*12), "Estable")
