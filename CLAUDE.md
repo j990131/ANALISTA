@@ -43,7 +43,7 @@ ANALISTA/
 └── ANALISTAUITests/           # UI tests (XCUITest)
 ```
 
-> **Analítica (`analisis/`):** workbook `clasificacion_productos_segmento_tienda_temporada.xlsx` + `scripts/clasif.py` (reglas segmento/familia/temporada) y `scripts/build.py` (genera el xlsx desde las hojas de Drive "RADIOGRAFIA…2026" y "stoks 20 de julio 2026").
+> **Analítica (`analisis/`):** workbook `clasificacion_productos_segmento_tienda_temporada.xlsx` + `scripts/clasif.py` (reglas segmento/familia/temporada) y `scripts/build.py` (genera el xlsx desde las hojas de Drive "RADIOGRAFIA…2026" y "stoks 20 de julio 2026"). `sql/`: queries SICAR (MySQL 5.6) de venta mensual por SKU × segmento de cliente + `exportar_sicar.ps1`; ver `analisis/sql/README.md`.
 
 > **Note:** This structure reflects the intended layout. Update this section as the project evolves.
 
