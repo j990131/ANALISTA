@@ -43,6 +43,8 @@ ANALISTA/
 └── ANALISTAUITests/           # UI tests (XCUITest)
 ```
 
+> **Analítica (`analisis/`):** workbook `clasificacion_productos_segmento_tienda_temporada.xlsx` + `scripts/clasif.py` (reglas segmento/familia/temporada) y `scripts/build.py` (genera el xlsx desde las hojas de Drive "RADIOGRAFIA…2026" y "stoks 20 de julio 2026").
+
 > **Note:** This structure reflects the intended layout. Update this section as the project evolves.
 
 ---
